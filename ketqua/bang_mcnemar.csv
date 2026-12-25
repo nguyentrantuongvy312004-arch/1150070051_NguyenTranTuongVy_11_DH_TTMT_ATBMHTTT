@@ -1,0 +1,28 @@
+bo,so_voi,nhom_dung_ho_sai,nhom_sai_ho_dung,p_mcnemar,p_holm,ket_luan
+A,SSNN (MLP tự điều chỉnh),3,0,0.25,1.0,Không khác biệt có ý nghĩa
+A,RF đặc trưng heuristic,0,0,1.0,1.0,Không khác biệt có ý nghĩa
+A,RF đặc trưng NLP của URL,238,0,2.9241378724077697e-53,3.801379234130101e-52,Nhóm tốt hơn
+A,OFS-NN (chọn đặc trưng + MLP),6,0,0.03125,0.25,Không khác biệt có ý nghĩa
+A,Bagging-ExtraTrees (BET),1,0,1.0,1.0,Không khác biệt có ý nghĩa
+A,Lọc đặc trưng + RF,0,0,1.0,1.0,Không khác biệt có ý nghĩa
+A,Học tăng dần (SGD),9,0,0.00390625,0.03515625,Nhóm tốt hơn
+A,XGBoost đơn lẻ,0,0,1.0,1.0,Không khác biệt có ý nghĩa
+A,LightGBM đơn lẻ,0,0,1.0,1.0,Không khác biệt có ý nghĩa
+B,SSNN (MLP tự điều chỉnh),23,12,0.09096894797535765,0.27290684392607295,Không khác biệt có ý nghĩa
+B,RF đặc trưng heuristic,41,5,2.4633265485217063e-07,1.231663274260853e-06,Nhóm tốt hơn
+B,RF đặc trưng NLP của URL,234,27,3.074564752841045e-37,2.7671082775569406e-36,Nhóm tốt hơn
+B,OFS-NN (chọn đặc trưng + MLP),44,11,1.5969025980790482e-05,6.387610392316193e-05,Nhóm tốt hơn
+B,Bagging-ExtraTrees (BET),82,6,1.295456185929889e-15,9.068193301509223e-15,Nhóm tốt hơn
+B,Lọc đặc trưng + RF,53,3,5.835160191278098e-11,3.501096114766859e-10,Nhóm tốt hơn
+B,Học tăng dần (SGD),199,8,8.111038819184888e-40,8.111038819184887e-39,Nhóm tốt hơn
+B,XGBoost đơn lẻ,2,0,0.5,1.0,Không khác biệt có ý nghĩa
+B,LightGBM đơn lẻ,1,1,1.0,1.0,Không khác biệt có ý nghĩa
+A,LSTM ký tự,277,0,9.213625391228448e-62,1.2899075547719828e-60,Nhóm tốt hơn
+A,CNN ký tự,102,0,1.5164455243166274e-23,1.5164455243166274e-22,Nhóm tốt hơn
+A,CNN gọn nhẹ,119,0,2.8585386850375234e-27,3.1443925535412757e-26,Nhóm tốt hơn
+A,Lai DNN-LSTM,6,0,0.03125,0.25,Không khác biệt có ý nghĩa
+B,LSTM ký tự,5547,12,0.0,0.0,Nhóm tốt hơn
+B,CNN ký tự,4883,14,0.0,0.0,Nhóm tốt hơn
+B,CNN gọn nhẹ,5066,17,0.0,0.0,Nhóm tốt hơn
+B,Lai DNN-LSTM,136,9,1.2676436457489472e-25,1.0141149165991577e-24,Nhóm tốt hơn
+A,Quy tắc 1 cột (lối tắt),153,0,1.044623212667308e-34,1.2535478552007697e-33,Nhóm tốt hơn

@@ -1,0 +1,7 @@
+nguyen_tac,cach_dap_ung,so_lieu
+Tự chủ,"Chỉ hiện cảnh báo, người dùng vẫn được quyết định mở trang hay không",Thiết kế
+Có lợi,Phát hiện đúng phần lớn trang lừa đảo,Recall = 99.8806%
+Không gây hại,"Ít báo nhầm trang thật (gây phiền, mất tin tưởng)",FPR = 0.0260%
+Công bằng,"Chạy như nhau cho mọi người, nhanh, không cần máy mạnh",0.016 ms/URL
+Minh bạch,Nêu 3 lý do chính bằng SHAP cho mỗi cảnh báo,Xem vi_du_canh_bao.csv
+Riêng tư,"Chỉ dùng URL và mã trang, không thu thập dữ liệu người dùng",Thiết kế

@@ -1,0 +1,15 @@
+mo_hinh,A,B,giam_F1_diem_%
+Stacking (nhóm đề xuất),1.0,0.99923,0.07713
+LightGBM đơn lẻ,1.0,0.99923,0.07713
+XGBoost đơn lẻ,1.0,0.99918,0.08211
+SSNN (MLP tự điều chỉnh),0.99993,0.99895,0.09707
+OFS-NN (chọn đặc trưng + MLP),0.99985,0.99841,0.14434
+RF đặc trưng heuristic,1.0,0.99833,0.1668
+Lọc đặc trưng + RF,1.0,0.99798,0.20166
+Bagging-ExtraTrees (BET),0.99998,0.99733,0.26422
+Lai DNN-LSTM,0.99985,0.99607,0.37848
+Học tăng dần (SGD),0.99978,0.99448,0.52974
+RF đặc trưng NLP của URL,0.99408,0.99408,0.0
+CNN ký tự,0.99746,0.86978,12.7679
+CNN gọn nhẹ,0.99703,0.86075,13.62784
+LSTM ký tự,0.99308,0.8446,14.84764
